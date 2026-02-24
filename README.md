@@ -1,1 +1,0 @@
-# instructor1-diagnosis
